@@ -24,7 +24,8 @@
   [tool call]   aws_aws___search_documentation({'search_phrase': '"Versioning" "Amazon S3" what is versioning', 'topics': ['general']})
   ```
 
-- 気づき・疑問：設定ファイルにURLを1行追加するだけで、AWS側のサーバーが提供するドキュメント検索を使えたことに驚いた。外部の機能をMCP経由でエージェントから使える便利さを実感した。
+- 気づき・疑問：
+設定ファイルにURLを1行追加するだけで、AWS側のサーバーが提供するドキュメント検索を使えたことに驚いた。外部の機能をMCP経由でエージェントから使える便利さを実感した。
 
 ## 宿題
 
